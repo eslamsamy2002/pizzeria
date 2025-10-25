@@ -16,7 +16,7 @@ export default function SearchOrder() {
         placeholder="Search order #"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        className=" rounded-full bg-yellow-100 px-4 py-2 
+        className=" w-44 rounded-full bg-yellow-100 px-4 py-2 
         text-sm sm:text-base transition-all duration-300 placeholder:text-stone-400
         focus:outline-none focus:ring focus:ring-yellow-500 
         focus:ring-opacity-50 sm:w-80 sm:focus:w-96"
