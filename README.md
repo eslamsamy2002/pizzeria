@@ -1,21 +1,3 @@
-Perfect 😎 — here’s your **enhanced and professional README.md** for your GitHub repo
-with **GitHub badges**, **image placeholders**, and a sleek **visual layout** that instantly grabs attention.
-
-You can copy-paste this directly into your repo’s `README.md` file 👇
-
----
-
-````markdown
-# 🍕 Pizzeria – React + Vite
-
-![React](https://img.shields.io/badge/React-18.0.0-blue?logo=react)
-![Vite](https://img.shields.io/badge/Vite-4.0-purple?logo=vite)
-![Redux](https://img.shields.io/badge/Redux-Toolkit-764ABC?logo=redux)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.0-38B2AC?logo=tailwindcss)
-![Lottie](https://img.shields.io/badge/Lottie-Animations-FF6B6B?logo=lottiefiles)
-![License](https://img.shields.io/badge/License-MIT-green)
-
----
 
 > 🍽️ **A modern pizza ordering experience built with React, Vite, and Redux Toolkit.**  
 > Smooth animations, real API integration, and a delightful user flow from the oven to your screen.
