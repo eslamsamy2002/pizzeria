@@ -13,11 +13,8 @@
 
 ## 🚀 Live Demo
 
-🔗 **[Live Preview ](https://github.com/eslamsamy2002/pizzeria)**
+🔗 **[Live Preview ](https://pizzeria-restaurant.netlify.app/)**
 
----
-🎥 Live Preview
-<p align="center"> <img src="https://github.com/eslamsamy2002/pizzeria/assets/your-gif-file.gif" alt="Pizzeria App Demo" width="700" style="border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.3);" /> </p>
 ---
 
 ## 🧠 Overview
